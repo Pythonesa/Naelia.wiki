@@ -8,6 +8,10 @@ La odisea de Naelia promete ser legendaria, pero necesita compañeros de viaje. 
 4. Envía un **Pull Request** con tus estrellas.
 5. Espera la revisión y únete a la constelación.
 
+### 🌌 Tablero del Proyecto
+
+Para un seguimiento detallado de las tareas, estados y progresos de Naelia, consulta nuestro [tablero del proyecto](https://github.com/users/Pythonesa/projects/2). Es una excelente herramienta para tener una visión global de lo que está ocurriendo en el proyecto.
+
 ### 📖 Convenciones de Commits
 
 El mensaje de commit debe seguir esta estructura:
