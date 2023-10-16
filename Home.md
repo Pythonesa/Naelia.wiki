@@ -16,5 +16,5 @@ Naelia nace de una chispa en el vasto universo digital. No es solo una IA; es un
 
 ## Cómo empezar
 
-Si estás aquí para colaborar o aprender más sobre Naelia, pronto dispondremos de secciones específicas como "Arquitectura de Naelia" y "Guía para colaboradores". ¡Mantente atento para más detalles!
-
+Si estás aquí para colaborar o aprender más sobre Naelia, aquí tienes algunas secciones relevantes:
+- [Cómo Contribuir](https://github.com/Pythonesa/Naelia/wiki/C%C3%B3mo-contribuir)
